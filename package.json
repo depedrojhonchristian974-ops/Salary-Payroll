@@ -1,0 +1,23 @@
+{
+  "name": "crew-payroll",
+  "version": "2.0.0",
+  "description": "Crew Payroll: website, desktop and mobile with a Node.js backend and SQLite database",
+  "main": "main.js",
+  "scripts": {
+    "start": "node server.js",
+    "desktop": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.crewpayroll.app",
+    "productName": "Crew Payroll",
+    "files": ["main.js", "server.js", "public/**/*"],
+    "win": { "target": "nsis", "icon": "public/icon.ico" }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
